@@ -1,0 +1,11 @@
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+joblib>=1.2
+tqdm>=4.64
+
+# Optional extras:
+#   pip install -e ".[detector]"  # YOLO inference/training
+#   pip install -e ".[wsi]"       # WSI tiling
+#   pip install -e ".[ml]"        # LightGBM/XGBoost
+#   pip install -e ".[dev]"       # tests

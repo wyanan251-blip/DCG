@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "CerviGrade: Interpretable WSI-Level Cervical Cytology Grading"
+message: "If you use this code, please cite the associated paper."
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yanan
+  - family-names: Luo
+    given-names: Yong
+  - family-names: Hao
+    given-names: Zongjie
+  - family-names: Zhang
+    given-names: Yi
+  - family-names: Cao
+    given-names: Dehua
+  - family-names: Cai
+    given-names: Xinchang
+  - family-names: Li
+    given-names: Cheng
+  - family-names: Du
+    given-names: Bo
+version: 0.1.0
+date-released: 2026-06-04
